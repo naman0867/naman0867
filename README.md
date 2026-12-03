@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e14,45:003d2b,100:00ff88&height=220&section=header&text=NAMAN%20KUMAR&fontSize=56&fontColor=00ff88&fontAlignY=38&desc=WALL%20STREET%20DEVELOPER%20%7C%20BACKEND%20%C2%B7%20AI%20%C2%B7%20LOW-LATENCY%20SYSTEMS&descAlignY=60&descSize=15&descColor=ffb000&v=5" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e14,45:003d2b,100:00ff88&height=220&section=header&text=NAMAN%20KUMAR&fontSize=56&fontColor=00ff88&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20%C2%B7%20AI%20%C2%B7%20LOW-LATENCY%20SYSTEMS&descAlignY=60&descSize=15&descColor=ffb000&v=5" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&pause=900&color=00FF88&background=0A0E14&center=true&vCenter=true&width=900&height=50&lines=NKMR+%E2%96%B2+%2B4.20%25++%7C++JAVA+%E2%96%B2+%2B1.8%25++%7C++PY+%E2%96%B2+%2B3.1%25++%7C++GO+%E2%96%B2+%2B2.4%25++%7C++AWS+%E2%96%B2+%2B0.9%25;%3E+order_book.match%28%29+%E2%80%94+built+for+speed;%3E+latency+is+a+feature%2C+not+a+metric;%3E+ship+fast.+measure+everything.+repeat." alt="ticker tape"/>
 
